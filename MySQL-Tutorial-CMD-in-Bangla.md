@@ -1,4 +1,4 @@
-# [MySQL Tutorial Bangla](https://www.youtube.com/playlist?list=PLKiZXxQe7OiDFNf8mUkQS464WGkOz_Y6y)
+# [MySQL Tutorial CMD in Bangla](https://www.youtube.com/playlist?list=PLKiZXxQe7OiDFNf8mUkQS464WGkOz_Y6y)
 
 * MySQL Tutorial Bangla CMD - Installing WAMP
 [Youtube Video](https://youtu.be/mZcgqgRa12Y)
