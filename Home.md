@@ -29,6 +29,6 @@ Follow Me At :
 * [Digital Logic Design Tutorial Bangla](https://www.youtube.com/watch?v=BrAUTDxNdKA&index=1&list=PLKiZXxQe7OiCpRWjor5buLxwVAUfu6oEY&t=54s) - [Wiki](https://github.com/SayefReyadh/tutorials/wiki/Digital-Logic-Design-Tutorial-Bangla)
 * [Digital System Design Bangla Tutorial](https://www.youtube.com/watch?v=lRe3nV9WaNc&t=12s&list=PLKiZXxQe7OiA8JhKYlCyuY9zgdTmgxuR7&index=1) - [Wiki](https://github.com/SayefReyadh/tutorials/wiki/Digital-System-Design-Bangla-Tutorial)
 * [Java Swing Tutorial Bangla](https://www.youtube.com/watch?v=0wcgl6ZS-z0&t=23s&list=PLKiZXxQe7OiA5mNabWJ2ONtuf1MO7-ROc&index=1) - [Wiki](https://github.com/SayefReyadh/tutorials/wiki/Java-Swing-Tutorial-Bangla)
-* [MySQL Tutorial Bangla](https://www.youtube.com/watch?v=mZcgqgRa12Y&list=PLKiZXxQe7OiDFNf8mUkQS464WGkOz_Y6y&index=1&t=23s) - [Wiki]()
+* [MySQL Tutorial Bangla](https://www.youtube.com/watch?v=mZcgqgRa12Y&list=PLKiZXxQe7OiDFNf8mUkQS464WGkOz_Y6y&index=1&t=23s) - [Wiki](https://github.com/SayefReyadh/tutorials/wiki/MySQL-Tutorial-CMD-in-Bangla)
 * [HTML Tutorial in Bangla 2017](https://www.youtube.com/watch?v=SpnEq4ir_jo&index=1&list=PLKiZXxQe7OiAi-I29sGkOeYIs2BD5Xqv8) - [Wiki](https://github.com/SayefReyadh/tutorials/wiki/HTML-Tutorial-in-Bangla-2017)
 
