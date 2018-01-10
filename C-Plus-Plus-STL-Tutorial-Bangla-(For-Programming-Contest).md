@@ -21,3 +21,5 @@
 * C++ STL Tutorial Bangla - Priority Queue
 [Youtube Video](https://youtu.be/yKPRRQTSi1c)
 
+* C++ STL Tutorial Bangla - Sort (Structure Sort)
+[Youtube Video](https://youtu.be/kDQiS5F3kZk) - [SortTemplate.cpp](https://github.com/SayefReyadh/tutorials/blob/master/Data-Structure-Algorithms-Tutorial/SortTemplate.cpp)
